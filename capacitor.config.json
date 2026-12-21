@@ -1,0 +1,11 @@
+{
+"appId": "com.apexswell.game",
+"appName": "Apex Swell",
+"webDir": "www",
+"bundledWebRuntime": false,
+"plugins": {
+"SystemBars": {
+"insetsHandling": "css"
+}
+}
+}
